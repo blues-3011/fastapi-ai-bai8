@@ -1,0 +1,8 @@
+fastapi[standard]==0.113.0 # Framework Web API kèm công cụ dòng lệnh (fastapi dev)
+uvicorn                   # Máy chủ ASGI chạy ứng dụng FastAPI
+sqlalchemy>=2.0,<3.0      # Thư viện ORM thao tác bảng summary_tasks trong PostgreSQL
+psycopg2-binary>=2.9.9    # Driver kết nối Python/SQLAlchemy với PostgreSQL
+python-dotenv             # Đọc khóa bí mật DATABASE_URL, LLM_API_KEY từ file .env
+jinja2                    # Template Engine kết xuất giao diện HTML
+python-multipart          # Đọc dữ liệu văn bản gửi lên từ Form HTML
+requests                  # Gọi HTTP POST sang Google Gemini API bên trong tác vụ nền
